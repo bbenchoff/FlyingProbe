@@ -12,7 +12,7 @@ A flying probe tester touches a pair of needles to any two points on a board and
 
 ## Status
 
-This repository holds the mechanical design for the frame and the two gantries: the cut plates, the printed parts and pictures of each. The probe heads in the video are not in the parts set yet, and there is no bill of materials, wiring or software here.
+This repository holds the mechanical design for the frame and the two gantries: the cut plates, the printed parts and pictures of each. The probe heads in the video are not in the parts set yet, and there is no wiring or software here. Bought parts are listed in [`BOM.md`](BOM.md).
 
 ## How it goes together
 
@@ -46,6 +46,7 @@ STL files in [`Parts/STL`](Parts/STL).
 | X spacer, motor end | <img src="Pics/XspacerMotor.png" width="220"> | [`XSpacerMotor.stl`](Parts/STL/XSpacerMotor.stl) |
 | X spacer, idler end | <img src="Pics/XSpacerEnd.png" width="220"> | [`XSpacerEnd.stl`](Parts/STL/XSpacerEnd.stl) |
 | Z limit switch cover | <img src="Pics/ZLimitCover.png" width="220"> | [`Zlimitcover.stl`](Parts/STL/Zlimitcover.stl) |
+| Foot | <img src="Pics/foot.png" width="220"> | [`Foot.stl`](Parts/STL/Foot.stl) |
 
 ## Repository layout
 

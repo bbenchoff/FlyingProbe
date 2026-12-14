@@ -2,17 +2,15 @@
 
 Parts for the frame and the two gantries. Motors, V-wheels, the 2020 gantry extrusions, X belts and control boards come from the two donor Ender 3 printers and are not listed here.
 
-Quantities marked *est.* are worked out from the CAD pictures and the plate drawings, not from a finished assembly. Check them against the model before ordering more.
+Quantities marked *est.* are worked out from the CAD pictures and the plate drawings. Check them against the model.
 
-## Still to buy
+## Frame
 
-| Item | Needed | Where | Notes |
+| Item | Needed | Source | Used for |
 |---|---|---|---|
-| 2040 V-slot extrusion, 500 mm | 4 | [SeekLiny 2040 V-slot, 4-pack, 500 mm, black (Amazon)](https://www.amazon.com/dp/B0D4CP2N52) or [OpenBuilds V-Slot 20x40, 500 mm](https://openbuildspartstore.com/v-slot-20x40-linear-rail/) | The four rails between the side panels. Must be V-slot, not plain T-slot, because the gantry wheels run on it. Pick the 4-pack / 500 mm / black option on the Amazon listing. The end holes need tapping M5. |
+| 2040 V-slot extrusion, 500 mm | 4 | [SeekLiny 2040 V-slot, 4-pack, 500 mm, black (Amazon)](https://www.amazon.com/dp/B0D4CP2N52) or [OpenBuilds V-Slot 20x40, 500 mm](https://openbuildspartstore.com/v-slot-20x40-linear-rail/) | The four rails between the side panels. It must be V-slot, not plain T-slot, because the gantry wheels run on it. On the Amazon listing pick the 4-pack / 500 mm / black option. The end holes need tapping M5. |
 
-## Bought
-
-### Y drive: belts, pulleys and idlers
+## Y drive: belts, pulleys and idlers
 
 Each gantry is driven at both ends, so there are four Y belts, four motors and four motor brackets. Every bracket carries a motor pulley for its own belt and an idler for the belt coming from the opposite panel.
 
@@ -27,14 +25,15 @@ Each gantry is driven at both ends, so there are four Y belts, four motors and f
 | M8 × 1.25 thin nylon-insert locknut, zinc-plated | 5 | 4 | [McMaster 90453A115](https://www.mcmaster.com/90453A115/), $2.93 | Idler axle |
 | 5/16" SAE washer, 17-7 PH stainless, 0.343" ID, 0.688" OD | 2 × 5 | 8 *est.* | [McMaster 90472A120](https://www.mcmaster.com/90472A120/), $16.84 | Either side of each idler |
 
-### Probe heads and limit switches
+## Probe heads and limit switches
 
 | Item | Pack | Needed | Source | Used for |
 |---|---|---|---|---|
+| NEMA17 pancake linear stepper with 52 mm Tr5×8 lead screw shaft, RobotDigg 17HS0403-52N58 | 1 | 2 | [RobotDigg](https://robotdigg.com/product/1803/NEMA17-22mm-linear-stepper-motor-with-52mm-Tr5*8-lead-screw) | Z motor, one per probe head |
 | LM4UU linear ball bearing, 4 mm bore (HiPicco) | 12 | 4 *est.* | [Amazon B0BR295RBN](https://www.amazon.com/dp/B0BR295RBN) | Guide rod in each probe head |
 | Mechanical endstop switch module with cable (REIFENG) | 6 | 6 *est.* | [Amazon B07TWKH7F7](https://www.amazon.com/dp/B07TWKH7F7) | X, Y and Z on each gantry |
 
-### Screws
+## Screws
 
 Counts read from the holes in the plate drawings. Lengths are not confirmed.
 
@@ -43,6 +42,7 @@ Counts read from the holes in the plate drawings. Lengths are not confirmed.
 | M5 socket head, about 16 mm | 16 | Side panels into the tapped ends of the four rails (8 holes per panel) |
 | M3 socket head | 16 | Four per Y motor through the motor bracket |
 | M3 socket head | 8 | Four per X motor through the gantry motor plate |
+| M3 socket head | 8 | Two per foot through the side panel |
 | Bracket-to-panel screws | 16 | Four per motor bracket (8 holes of 4.2 mm per panel; M4 clearance or M5 tapped) |
 | M5 screws, nuts and eccentric spacers for the V-wheels | from the donor printers | Gantry end plates and carriages |
 
