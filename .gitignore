@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+
+# Rendered frame sequences (about 8 GB). The scripts regenerate them and the
+# finished .mp4 files are kept.
+render/frames_*/
+fusion/AnimateMachine/frames/
+
+# Blender's automatic backup
+*.blend1
