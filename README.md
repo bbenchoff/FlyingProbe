@@ -1,8 +1,8 @@
 # FlyingProbe
 
-[![Two probe heads stepping across a bare PCB](Pics/Renders/flying_probe_preview.webp)](Pics/Renders/flying_probe_long.mp4)
+[![Two probe heads stepping across a bare PCB](Pics/Renders/flying_probe_preview.webp)](Pics/Renders/flying_probe_cine.mp4)
 
-*Preview loop. Click it for the full 90 second render ([`flying_probe_long.mp4`](Pics/Renders/flying_probe_long.mp4), 1080p, 78 MB). A shorter 40 second cut is in [`flying_probe_cine.mp4`](Pics/Renders/flying_probe_cine.mp4).*
+*Preview loop. Click it for the full 40 second render ([`flying_probe_cine.mp4`](Pics/Renders/flying_probe_cine.mp4), 20 MB). A longer 90 second cut is in [`flying_probe_long.mp4`](Pics/Renders/flying_probe_long.mp4) (1080p, 78 MB).*
 
 A two-headed flying probe tester for bare and assembled PCBs, built from the parts of two Ender 3 printers.
 
@@ -12,9 +12,13 @@ A flying probe tester touches a pair of needles to any two points on a board and
 
 ## Status
 
+The current state of this repo is only the X and Y axes and motion platform; the Z axis -- the actual probe -- has not been built yet.
+
 This repository holds the mechanical design for the frame and the two gantries: the cut plates, the printed parts and pictures of each. The probe heads in the video are not in the parts set yet, and there is no wiring or software here. Bought parts are listed in [`BOM.md`](BOM.md).
 
 ## How it goes together
+
+The X carriage is mostly taken from an old-style Ender3 3D printer. Some parts are replaced, but the motors and belts are taken from a 3D printer. In addition, you will need to have parts manufactured from sheet stock (sendcutsend) or 3D printed. You will also need four (4) lengths of 2040 V-slot aluminum extrusion. _Some_ Ender3 printers came with a Z-axis extension, which used 500mm V-slot extrusion, or you could spend $50 [and buy some here](https://www.amazon.com/dp/B0FM7N2PZV?th=1).
 
 Two side panels are tied together by aluminium extrusions, which are also the Y rails. Each gantry is one extrusion that rides those rails on V-wheels, with a motor plate at one end and an end plate at the other. A carriage runs along each gantry on its own V-wheels and is driven by a belt.
 
